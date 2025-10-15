@@ -1,0 +1,17 @@
+{
+  "name": "k8s-setup-ssh",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "ssh2": "^1.15.0"
+  },
+  "scripts": {
+    "setup": "node setup-k8s-ssh.js",
+    "setup:env": "node -r dotenv/config setup-k8s-ssh.js"
+  }
+}
+
+
